@@ -2176,3 +2176,58 @@ Summary: the leaders are still below the highs they set before the selloff (no f
 
 ### Decision
 **HOLD — no new trades; REGIME FLIPPED ON (+0.41%) but no setup clears the gate.** The authoritative deterministic read (`buy_gate.sh`) has SPY (738.845) above its 20-day SMA (735.80) by +0.41% → **regime ON**, the first ON read since the 10/15 flip, so buy-gate #1 now passes and an **urgent Discord alert was sent (STEP 5)** for the OFF→ON flip. But the flip is a narrow, one-day, counter-trend cross (index still ~12% below its October peak, defensive-led bounce, tech lagging) arriving the day before the November jobs report (Fri 12/4) and days before the FOMC (Dec 9). A deterministic breakout/volume screen of liquid leaders found **no valid setup**: only `$WMT` makes a marginal new high and it fails the 1.5× volume gate with no catalyst; the rest fail the breakout check outright. Book is **flat / 100% cash** ($99,147.92) — nothing to hold, no sell-side review, no stop or time-stop maintenance. New buys this week 0/3, day-trades 0/3. Cash stays put until a leader clears the full 11-check gate on a high-volume breakout and orderly 3–8% pullback — ideally after this week's binaries resolve and the ON read confirms it is durable, not a one-day head-fake. Force nothing.
+
+## 2026-12-04 (Fri) — Pre-Market Routine — 🟢 REGIME ON (confirmed, 2nd day)
+
+**Decision: HOLD — no new trades. Regime remains ON (+0.63%, strengthening from yesterday's +0.41%), but no candidate clears the full 11-check gate.** The authoritative deterministic Alpaca read (`buy_gate.sh`) returns **Regime PASS: SPY 739.03 vs 20-day SMA 734.41 → ABOVE by +0.63%** → **REGIME ON**, the second consecutive ON read (no flip today; the OFF→ON flip was yesterday 12/03 and was already alerted). Buy-gate #1 passes. But a deterministic breakout/volume screen of 20 liquid leaders found **no valid setup**: only `$TSLA` prints a fresh breakout and it fails the volume gate and the pullback band; every other leader is still well below its pre-selloff high (gate #9 FAIL). The tape is a counter-trend relief bounce still ~12% below the October peak, arriving into two binaries — the **November jobs report today (Fri 12/4, 8:30 ET)** and the **FOMC decision + SEP on Dec 9**. Book is **flat / 100% cash** ($99,147.92). No held positions → no sell-side review, no stop or time-stop maintenance. New buys this week 0/3, day-trades 0/3. Cash stays put until a leader clears the full gate on a high-volume breakout and orderly 3–8% pullback — ideally after this week's events confirm the ON read is durable.
+
+### Market Regime Status — ON (buy-gate #1 PASSES) — confirmed 2nd consecutive ON read
+- **Alpaca (deterministic, `buy_gate.sh`, authoritative):** `c1_regime: true [spy_close 739.03 vs spy_sma20 734.41]` → **REGIME ON (+0.63%)**. Governs per strategy. (84 bars; last bar = Thu 12/03 close; balance_asof 2026-12-03.)
+- **Strengthening, not fading.** SPY rose from the 12/02 read of 738.845 to 739.03, and the 20-day SMA fell from 735.80 to 734.41 (older higher bars still rolling off) → the ON margin widened from +0.41% to +0.63%. The one-day flip did not re-flip OFF on 12/03's close — it held and improved. Track: 10/2 ON, 10/15 −0.13% (flip OFF), 10/28 −0.09%, 11/10 −1.23%, 11/18 −2.98%, 11/19/20 −4.72% (deepest), 11/25 −3.27%, 11/26 −3.20%, 12/02 +0.41% (flip ON), **12/03 +0.63% (ON held)**.
+- **Still a counter-trend bounce, not a confirmed uptrend.** S&P 500 ~7,400 area, still ~12% below its October peak after the best week since Apr 2025 (a sharp relief rally reclaiming the 20-day, which closed out the worst November since 2008). SPY likely remains below its 200-day. Regime is ON today → #1 passes; do not anticipate — the next read governs, and today's NFP (8:30 ET, after this pre-market run) could move it.
+
+### Account Snapshot (live Alpaca, paper)
+Equity: **$99,147.92** | Cash: **$99,147.92** | Buying power: $396,591.68 (4x) / RegT $198,295.84 | Positions: **0 (FLAT)** | Open orders: **0** | Day trades: **0/3** | PDT: false | balance_asof 2026-12-03
+- Flat / 100% cash since the 9/2 PLTR trailing-stop exit. Phase P&L **−$852.08 (−0.85%)** off the live $100k base. Equity unchanged at $99,147.92 (nothing to mark; Day P&L $0.00 vs last_equity $99,147.92).
+- **New buys this week: 0/3** (week Mon 11/30 – Fri 12/4). Day-trade count 0/3, PDT false.
+- Risk budget: 1.5% × $99,147.92 = $1,487 → hard-capped at **$200 risk/trade** → $200 / 8% stop = **$2,500 max notional**.
+
+### Market Context
+- **S&P 500 ~7,400 area**, still ~12% below its October peak. Last week was the strongest since Apr 2025 (relief rally) even as November closed as the worst since 2008. The bounce has reclaimed the 20-day SMA on SPY. Mega-cap tech (NVDA, GOOGL) had been lagging the value/cyclical-led leg of the bounce.
+- **VIX:** easing — closed below 20 (~19.9 on 12/01) for the first time since 11/13, well off the 11/20 spike (35.89). Still above the sub-18 of a calm uptrend but materially calmer than late November — consistent with a stabilizing counter-trend bounce.
+- **WTI crude:** no fresh read today (Gemini rate-limited); last ~$83–84 (late Nov). Not decision-relevant to a flat book.
+- **Economic calendar (binaries):** **November jobs report (NFP) — TODAY Fri 12/4, 8:30 ET** (consensus ~80–90K payrolls, unemployment ~4.1%); this pre-market run (6 AM CT) is *before* the release. **FOMC decision + SEP/dot-plot — Dec 9.** Both market-moving; entering ahead of them on a young regime flip is low-conviction.
+- **Earnings:** Book flat — moot.
+
+### Sector Momentum
+- **Counter-trend, value/cyclical-led bounce with tech stabilizing — not clean momentum leadership.** The rally reclaiming the 20-day has been carried by value, cyclicals and small-caps, with mega-cap tech (the strategy's usual momentum engine) only beginning to steady. A relief rally inside a tape still ~12% off its highs is relative strength, not durable momentum. No clean actionable momentum pocket for a breakout long.
+
+### Earnings Watch (held positions reporting within 10 trading days)
+- **None held — no exit flags, no stop maintenance, no time-stop clocks running.**
+
+### Pre-market movers scan
+- **No reliable fresh web read** (Gemini 429; WebSearch returned mostly undated/stale movers). Idea generation was done deterministically instead via `buy_gate.sh` breakout/volume on 20 liquid leaders (below).
+
+### Trade Ideas (regime ON → ideas screened, none clears the full gate)
+Deterministic breakout/volume screen (`buy_gate.sh`, Alpaca bars, 12/03 close) across 20 liquid large-cap leaders. A valid setup needs gate #9 (breakout: last-5 high > prior swing high) **and** #10 (breakout volume ≥ 1.5× 20-day avg) **and** #8 (documented fresh catalyst) **and** an orderly 3–8% pullback. Results:
+
+- **`$TSLA`** — close $424.72. last-5 high $430.41 > prior high $414.19 → **c9 breakout PASS** (the only breakout in the screen). But **c10 volume FAIL** (last-5 max vol 1.06M vs 1.5× threshold 1.38M → only ~1.15×) — a low-conviction, below-threshold breakout, exactly what the volume filter rejects. Pullback only **1.3%** → below the 3% minimum entry band (shadow pullback fail). **c8 catalyst FAIL** (none documented). **Verdict: GATE FAIL** (c10, c8, pullback).
+- **Everything else — c9 breakout FAIL** (all still below pre-selloff highs; none clears #10 either):
+  - Mega-cap tech: `$NVDA` 150.5 (last5 160.0 vs prior 243.3), `$GOOGL` 291.7 (301.6 vs 364.1), `$MSFT` 467.1 (500.2 vs 559.1), `$AAPL` 346.8 (359.5 vs 360.8), `$META` 627.4 (655.7 vs 779.8), `$AVGO` 344.1 (346.1 vs 432.7), `$AMZN` 258.7 (267.0 vs 280.1), `$NFLX` 59.8 (61.9 vs 83.6), `$PLTR` 181.7 (184.9 vs 212.9), `$ORCL` 107.7 (112.3 vs 170.6).
+  - Value/defensive/other: `$WMT` 126.0 (133.1 vs 133.2 — just shy of breakout now, and c10 FAIL), `$COST` 1095.4 (1107.1 vs 1123.3), `$JPM` 320.8 (329.9 vs 366.3), `$V` 430.3 (433.8 vs 442.1), `$MA` 666.7 (676.4 vs 681.4), `$LLY` 1390.9 (1423.1 vs 1474.7), `$GE` 339.5 (341.8 vs 388.8), `$HD` 355.0 (362.9 vs 363.6), `$UNH` 363.0 (366.9 vs 426.5).
+
+Summary: with the index still ~12% below its October peak, the leaders have not yet reclaimed the highs they set before the selloff — so there are no fresh breakouts, and the one that exists (TSLA) is on tepid volume with no pullback and no catalyst. No valid breakout-on-pullback setup exists today.
+
+### STOCK Act scan (idea-generation only — never a buy reason)
+- **Not materially run** (Gemini rate-limited; idea-generation only and moot — no name could clear the gate today since no legitimate breakout-on-volume setup exists). Any surfaced name would independently need to clear the full 11-check gate (disclosures lag ~45 days, omit size/exits, frequently options — which we never trade). No names carried forward.
+
+### Research-tooling note
+- **Gemini (`gemini.sh`) FAILED — HTTP 429 (rate-limited) on every query → fell back to native WebSearch** per routine STEP 3. WebSearch gave usable (if mostly undated) context on the late-Nov/early-Dec tape (best week since Apr 2025, worst November since 2008), VIX easing below 20, and the econ calendar (NFP today 12/4, FOMC Dec 9), but no clean same-day sector/pre-market-movers read. **The regime and breakout/volume decisions rest on the deterministic Alpaca read (`buy_gate.sh`), which is unaffected by the web-tooling outage: SPY above its 20-day SMA by +0.63% → ON, and no leader clears #9+#10.**
+
+### Risk Factors
+- **Regime flip is young (2 days) and into event risk.** NFP today (8:30 ET) and FOMC Dec 9 can both whipsaw the tape; entering on a 2-day-old flip ahead of two binaries is the low-conviction entry the discipline forbids.
+- **Counter-trend bounce, not an uptrend.** Index still ~12% below its October peak; reclaiming the 20-day on a relief rally is relative strength, not durable momentum. Breakouts attempted here have a high false-positive rate — confirmed by the screen (no fresh breakouts among 20 leaders).
+- **No valid setup even with regime ON.** Nothing clears #9+#10 (+#8 +pullback); forcing a trade just because the filter is ON would violate "patience beats activity." Wait for a high-volume breakout on an orderly 3–8% pullback with a real catalyst.
+
+### Decision
+**HOLD — no new trades. Regime ON and strengthening (+0.63%, 2nd consecutive ON read), but no setup clears the full gate.** `buy_gate.sh` confirms SPY (739.03) above its 20-day SMA (734.41) by +0.63%, so #1 passes — but a 20-name deterministic breakout/volume screen finds no valid setup: only `$TSLA` prints a breakout and it fails volume (~1.15×), has no pullback (1.3%) and no catalyst; every other leader is still below its pre-selloff high. The tape is a 2-day-old counter-trend bounce ~12% below the October peak, arriving into the November jobs report today (8:30 ET, after this run) and the FOMC on Dec 9. Book is **flat / 100% cash** ($99,147.92) — nothing to hold, no sell-side or stop maintenance. New buys this week 0/3, day-trades 0/3. **No urgent Discord alert (STEP 5): book is flat (no −8% or earnings flags) and regime did not flip today (stayed ON).** Cash stays put until a leader clears the full 11-check gate on a high-volume breakout and orderly 3–8% pullback — ideally after this week's binaries resolve and the ON read proves durable. Force nothing.
