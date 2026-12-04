@@ -266,3 +266,62 @@
 - **Watchlist:** energy (the week's only firm sector — XLE led 11/12) and any leader printing a *fresh* 3-month/52-week high on ≥1.5× 20-day volume with an orderly 3–8% pullback — but only after a fresh regime read confirms ON. Force nothing.
 
 ### Grade: C
+
+---
+
+## Week of NOV 30 – DEC 04
+
+*Roughly the 12th consecutive flat / 100% cash week since the 9/2 PLTR trailing-stop exit — equity has printed the identical $99,147.92 every session for ~13 weeks (two intervening weeks, 11/16–20 and the 11/23–27 Thanksgiving week, had no committed Friday recap; account flat and regime-OFF across both). **This week was materially different and better than the prior cash weeks in two ways:** (1) the regime filter finally **flipped OFF→ON on Thu 12/03** — the first ON read since the 10/15 ON→OFF flip, ending a ~7-week OFF stretch — and the flip was **earned on a fresh deterministic `buy_gate.sh` read** and alerted to Discord; (2) for the first time in the stretch we did **not** lag the market — the S&P was essentially flat on the week (~−0.10% Fri-to-Fri). The discipline's decision **not** to chase the 2-day-old ON flip into the November jobs report was **vindicated same-day**: today's (Fri 12/04) NFP selloff drove SPY −1.47% from Thu's close (739.03 → 728.16), flipping the regime **back OFF at Friday's close** (SPY 728.16 < 20-day SMA 734.15, −0.82%). A classic one-to-two-day head-fake flip — exactly the low-conviction entry the gate forbids.*
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting equity (Mon open) | $99,147.92 *(no committed 11/30 open snapshot; equity unchanged since the 9/2 exit — first committed snapshot this week was 12/02 EOD at $99,147.92)* |
+| Ending equity (Fri close) | $99,147.92 *(live Alpaca, balance_asof 12/03; portfolio_value $99,147.92, 100% cash, 0 positions, 0 open orders — book cannot mark, so unchanged at Fri 12/04 close)* |
+| Week return | $0.00 (0.00%) |
+| S&P 500 week return | **~−0.10%** *(Alpaca SPY bars: Fri 11/27 close 728.86 → Fri 12/04 close 728.16, −0.10%; Mon 11/30 open 731.75 → Fri close 728.16 = −0.49%). Roughly flat — SPY ground 732→739 Mon–Thu then gave it all back Friday on the jobs print.* |
+| Trades taken | 0 (0 new buys, 0 closed) |
+| Win / Loss / Open | W:0 L:0 O:0 |
+| Win rate (closed only) | N/A (no closed trades) |
+| Best trade | N/A (no trades) |
+| Worst trade | N/A (no trades) |
+| Profit factor | N/A (no closed trades) |
+| Regime filter days | **The regime flipped this week.** 2 fresh deterministic `buy_gate.sh` reads, both ON at read time (Thu 12/03 SPY 738.845 > 20d SMA 735.80, +0.41% — the OFF→ON flip, first ON since 10/15; Fri 12/04 pre-market SPY 739.03 > 734.41, +0.63%, ON held). 3 sessions carried the stale/last-read OFF (Mon 11/30, Tue 12/01 no committed routine; Wed 12/02 EOD-only). **Week-end posture: flipped BACK OFF at the Fri 12/04 close** (SPY 728.16 < 20d SMA 734.15, −0.82%) on the NFP selloff — the ON window lasted ~2 sessions. |
+
+### Closed Trades This Week
+| Symbol | Entry | Exit | P&L | Reason |
+|--------|-------|------|-----|--------|
+| — | — | — | — | No trades closed this week (last close was PLTR on 9/2, realized −$111.77). |
+
+### Open Positions at Week End
+| Symbol | Entry | Current | Unreal. P&L | Stop |
+|--------|-------|---------|-------------|------|
+| — | — | — | — | — |
+
+*100% cash — zero open positions, zero open orders ($99,147.92). Phase P&L −$852.08 (−0.85%) off the live $100k base.*
+
+### What Worked
+- **The regime filter did its single highest-value job — twice, in one week.** It (1) correctly flipped ON when SPY reclaimed its 20-day, and (2) when the Friday jobs report knocked SPY back below the line, it flipped OFF again the same day. The strategy's explicit rule — *do not chase a narrow, young flip into a binary event* — was followed (research logs 12/03 and 12/04 both flagged the flip as low-conviction into NFP/FOMC and declined to buy) and was **vindicated within 24 hours**: anyone who bought the flip is red into the Dec 9 FOMC. This is the regime rule and the patience rule working exactly as designed.
+- **No opportunity cost this week — the recurring lag finally wasn't a factor.** S&P ~flat (−0.10% Fri-to-Fri) while we sat cash, so being flat cost essentially nothing — the first week of the stretch where "lagged an up market" does not apply. Cash was both correct and costless.
+- **The posture was earned, not assumed.** Fresh deterministic reads were actually placed Thu/Fri and the OFF→ON flip was alerted to Discord — the process fix from the 10/19–23 stale-read failure held on the two sessions that mattered most (the flip and its confirmation).
+- **The breakout + volume gate correctly found nothing.** With the index still ~12% below its October peak, a 20-name deterministic screen showed no leader has reclaimed its pre-selloff high (c9 FAIL across the board); the lone breakout (TSLA) failed volume (~1.15×), had no 3–8% pullback (1.3%) and no catalyst. Capital preserved; zero rule violations for a ~12th straight week.
+
+### What Didn't Work
+- **Early-week cadence gaps persist.** Mon 11/30 and Tue 12/01 ran no committed routine, and Wed 12/02 was EOD-only — so the regime's OFF→ON flip was not actually caught until Thu 12/03. Had a leader offered a clean setup Mon–Wed, the stale-OFF carry would have (defensibly) kept us out, but the audit trail still has holes on three of five sessions. The two sessions that mattered (the flip and its confirm) were fresh; the first three were not.
+- **Research tooling was down all week.** `gemini.sh` returned HTTP 429 (rate-limited) on every query across both the 12/03 and 12/04 pre-market runs; the fallback WebSearch gave only stale/undated macro context and no clean same-day VIX/sector/mover read. Idea generation and the regime read fell back entirely to the deterministic Alpaca `buy_gate.sh` (which is unaffected and authoritative), so decision quality held — but the qualitative catalyst/sector layer (gate check #8) was effectively blind all week.
+- **Idea-supply drought is now ~3 months old.** For ~13 weeks no name has cleared the full 11-check gate; even with the regime finally ON for two sessions, the breakout layer found nothing because the leaders are all still well below pre-selloff highs. The binding constraint rotated from "regime OFF" to "no fresh breakouts in a counter-trend bounce," but the net result — an unbroken cash position — is unchanged.
+
+### Key Lessons
+- **A head-fake flip is the textbook case for the "don't chase a young flip into a binary" rule.** The regime went ON Thu, we declined to buy ahead of Friday's NFP (explicitly citing the risk), and Friday's print flipped it straight back OFF. This is the cleanest same-week vindication of the patience/regime discipline in the log: the rule's entire purpose is to refuse exactly this entry, and it did. Bank the lesson — a 1–2 day cross above the 20-day on a counter-trend bounce into an event is a signal to *wait for confirmation*, not to act.
+- **"Regime ON" is necessary but not sufficient — and this week proved why the other gates matter.** The filter flipped ON, yet the breakout + volume + catalyst gates still (correctly) blocked every candidate because the tape is a relief bounce 12% below its highs with no fresh leadership. Don't treat an ON flip as a green light to force a trade; it only opens the door for a setup that still has to clear #8–#10.
+- **Deterministic reads are the backbone when tooling fails.** Gemini was down the entire week, yet the regime flip, its confirmation, and the full 20-name breakout screen were all executed cleanly off Alpaca bars via `buy_gate.sh`. The qualitative layer (catalysts, sectors) degrades gracefully to "no documented catalyst → gate #8 FAIL," which is conservative and correct. The deterministic core must never depend on the web tooling.
+
+### Adjustments for Next Week
+- **No rule changes.** No rule has proven out for 2+ consecutive weeks or failed badly with data to justify a rulebook edit. If anything, this week is strong evidence **for** keeping the regime filter and the patience rule unchanged — they just avoided a head-fake flip into a jobs report that would have put the book underwater going into the FOMC. `memory/TRADING-STRATEGY.md` left unchanged.
+- **Event-risk map:** **FOMC decision + SEP/dot-plot on Dec 9** is next week's binary — a rate cut/hold and the updated projections will likely set the near-term regime path. The regime is back OFF at this week's close (SPY 728.16 < 20d SMA 734.15), so cash is correct by rule going in; **do not pre-position ahead of the FOMC.** The November jobs report (today) is now behind us.
+- **Process focus:** (1) run the **pre-market routine every session** and place a fresh `buy_gate.sh` regime read — the early-week gaps (11/30–12/02) let the flip go uncaught for three sessions; (2) commit an **EOD snapshot every session** to close the audit-trail holes; (3) if `gemini.sh` stays 429, lean on the deterministic screen and treat gate #8 (catalyst) as an automatic FAIL absent a documented, verified catalyst — never relax it to compensate for the tooling outage.
+- **Watchlist:** the regime must first re-confirm **ON on a fresh read** (SPY closing back above ~734) — don't act on the OFF close. If/when it does, screen the leaders for a *fresh* 3-month/52-week high on ≥1.5× 20-day volume with an orderly 3–8% pullback and a real catalyst. TSLA was the only name even printing a breakout this week (on thin volume, no pullback) — watch it for a volume-confirmed setup, but force nothing.
+
+### Grade: B-
+
+*Decision quality was the best of the cash stretch: the regime flip was caught and alerted, the head-fake was correctly declined and vindicated same-day, and no rule was broken. Opportunity cost was ~zero (flat market). Held back from higher by the ~3-month idea drought (still zero trades), early-week cadence gaps, and an all-week Gemini outage that blinded the qualitative layer. A clean, disciplined, well-timed week — the process did everything right; the market simply offered no gate-clearing setup.*
