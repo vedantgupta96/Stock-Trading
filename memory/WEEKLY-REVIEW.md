@@ -266,3 +266,61 @@
 - **Watchlist:** energy (the week's only firm sector — XLE led 11/12) and any leader printing a *fresh* 3-month/52-week high on ≥1.5× 20-day volume with an orderly 3–8% pullback — but only after a fresh regime read confirms ON. Force nothing.
 
 ### Grade: C
+
+---
+
+## Week of DEC 07 – DEC 11
+
+*Flat / 100% cash all week — equity has printed the identical $99,147.92 every session since the 9/2 PLTR trailing-stop exit (~14 weeks). The headline this week: unlike the recent flat weeks that lagged **up** markets, the S&P fell **−2.68%** and the regime filter had us correctly in cash the whole time — flat beat the index by ~+2.7pts. The brief early-December ON flip (12/1–12/3, +0.35%→+0.63%) proved to be exactly the counter-trend head-fake the 12/3–12/4 research flagged: it re-flipped OFF on 12/4's own close and stayed OFF every session this week, deepening through the **FOMC (Dec 9)** and a **−3.36% single-session drop on 12/10**. An account that had chased the young flip ahead of the Fed would be sitting in a loss; we took zero drawdown. Cadence was thin again — only one committed session this week (12/7, EOD-only, carrying a stale "last-read ON"); the first fresh deterministic read was placed today (12/11) and confirms OFF.*
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting equity (Mon open) | $99,147.92 *(first snapshot this week, 12/7 EOD; unchanged since the 9/2 exit — no committed 12/7 open snapshot)* |
+| Ending equity (Fri close) | $99,147.92 *(live Alpaca, balance_asof 12/10; portfolio_value $99,147.92, 100% cash, 0 positions, 0 open orders)* |
+| Week return | $0.00 (0.00%) |
+| S&P 500 week return | **−2.68%** *(SPY $724.75 open Mon 12/7 → $705.35 close Fri 12/11, Alpaca bars; −3.13% Fri-to-Fri from the 12/4 close $728.16. Deterministic — Gemini was rate-limited (429) and the web read gave no clean weekly figure.)* |
+| Trades taken | 0 (0 new buys, 0 closed) |
+| Win / Loss / Open | W:0 L:0 O:0 |
+| Win rate (closed only) | N/A (no closed trades) |
+| Best trade | N/A (no trades) |
+| Worst trade | N/A (no trades) |
+| Profit factor | N/A (no closed trades) |
+| Regime filter days | **5 OFF / 0 ON** (deterministic SPY close vs 20-day SMA, Alpaca bars: 12/7 −1.68%, 12/8 −1.02%, 12/9 −0.84%, 12/10 −3.36%, 12/11 −2.76%). The brief 12/1–12/3 ON flip (+0.35%→+0.63%) re-flipped OFF on 12/4's own close (728.16 < 734.15, −0.82%) and never recovered. Only one session committed this week (12/7, EOD-only) carried a stale "last-read ON" from the 12/4 pre-market run; the first fresh `buy_gate.sh` read of the week was placed today 12/11 → **OFF −2.76%** (SPY 705.35 < 20d SMA 725.35). |
+
+### Closed Trades This Week
+| Symbol | Entry | Exit | P&L | Reason |
+|--------|-------|------|-----|--------|
+| — | — | — | — | No trades closed this week (last close was PLTR on 9/2, realized −$111.77). |
+
+### Open Positions at Week End
+| Symbol | Entry | Current | Unreal. P&L | Stop |
+|--------|-------|---------|-------------|------|
+| — | — | — | — | — |
+
+*100% cash — zero open positions, zero open orders ($99,147.92). Phase P&L −$852.08 (−0.85%) off the live $100k base.*
+
+### What Worked
+- **The regime filter earned its keep this week — it kept us out of a −2.68% down market.** This is the first flat week in the ~14-week cash stretch where sitting in cash wasn't merely capital-preservation-with-opportunity-cost; the index actually fell, and the S&P-vs-20-day-SMA rule had us correctly OFF every session. Flat outperformed the benchmark by ~+2.7 points on the week with zero drawdown.
+- **Refusing to chase the young ON flip was vindicated, hard.** The 12/3–12/4 research entries flagged the early-December flip as a narrow (+0.41→+0.63%), 2–3-day-old counter-trend cross arriving into the NFP (12/4) and FOMC (12/9) binaries, and declined to buy it. The flip re-flipped OFF on 12/4's own close and the tape then sold off into and after the Fed (−3.36% on 12/10). "Don't buy a young counter-trend flip ahead of a binary" was exactly right.
+- **Capital fully preserved — zero drawdown, zero rule violations.** No losing trade, no stop breach, no gate violation for a ~14th straight week; a clean risk record held through an FOMC week and a sharp down tape.
+- **Flat book meant no sell-side exposure into the volatility.** With 0 positions there were no stops to defend through the 12/10 drop, no earnings exits, no time-stop clocks — nothing to manage into a two-sided, event-heavy week.
+
+### What Didn't Work
+- **Cadence was thin again through an FOMC week.** Only one session committed this week (12/7, EOD-only); no pre-market routine ran 12/8–12/10, and the sole committed snapshot carried a **stale "last-read ON"** that had in fact already flipped OFF on 12/4's close. The outcome was harmless *only because the book was flat* (nothing to buy, nothing to hold) and today's fresh read caught the OFF — but running an FOMC week on a stale regime read is the same process weakness flagged in the 10/19–23 review. Had the regime instead flipped the other way, we'd have been blind to it.
+- **Audit-trail gaps persist.** No EOD snapshot committed 12/8–12/10; 12/11's snapshot is being written as part of this review. Equity was unchanged across every gap, but the daily trail still has holes.
+- **Idea flow remains non-existent — correctly.** For ~14 weeks no name has cleared the full 11-check gate. With the regime OFF every session this week, no ideas were generated at all, which is the right answer, but the cash stretch is now very long.
+
+### Key Lessons
+- **A regime-OFF down week is the filter paying out, not neutrality.** Every prior flat week this quarter lagged an up market (real opportunity cost). This week the rule did the opposite — it sidestepped a −2.68% decline. The whole point of the S&P-vs-20-day-SMA filter is to be in cash when trends break; this is what that looks like when the market finally goes down. Hold the discipline exactly as-is.
+- **A young counter-trend flip into a binary is not a buy signal — this week proved it.** The 12/1–12/3 ON cross (index still ~12% below its October peak, defensive-led, into NFP+FOMC) re-flipped OFF within one session. The lesson, now backed by data: require the ON read to be *durable* — ideally SPY holding above a rising 20-day across multiple sessions and clearing event risk — before treating a flip as actionable. Don't pre-position on a narrow, days-old cross.
+- **"Cash is correct" was earned at the open and the close, but not in between.** Today's fresh read confirms OFF and the whole-week deterministic path confirms OFF throughout — so the posture was right. But it was *verified* on only the first and last sessions; the middle three ran on a stale carry. Distinguish "screened and confirmed OFF" from "assumed OFF" — this week it happened to be the same, but the habit is the risk.
+
+### Adjustments for Next Week
+- **No rule changes.** No rule has proven out for 2+ consecutive weeks or failed badly with data to justify a rulebook edit. This week the regime filter performed exactly as designed — keeping us out of a down market after correctly declining a failed counter-trend flip — so `memory/TRADING-STRATEGY.md` is left unchanged. The cash stretch is a market-quality + regime outcome, not a rule failure.
+- **Process focus (the one binding issue):** (1) run the **pre-market routine every session** and place a fresh `buy_gate.sh` regime read — don't carry a stale read through a week, least of all an FOMC week; (2) commit an **EOD snapshot every session** to close the audit-trail gaps (only 12/7 committed this week); (3) the regime is **confirmed OFF (−2.76%)** — stay 100% cash and do not anticipate a flip; the next fresh read governs any entry.
+- **Event-risk / regime map:** The post-FOMC (Dec 9) selloff drove SPY from ~728 to 705 and the 20-day SMA is still falling (725.35). A flip back to ON now requires SPY to *close above* a declining ~725 line, ideally with the line itself turning up — a meaningful move from here. CPI/PPI and any late-December data are the next catalysts; do not force an entry into a thin, holiday-season tape.
+- **Watchlist:** none actionable with the regime OFF. When a fresh read confirms ON, re-screen leaders for a *fresh* 3-month/52-week high on ≥1.5× 20-day volume with an orderly 3–8% pullback and a documented catalyst. Force nothing.
+
+### Grade: B-
+*Up from the recent run of C's: this is the first week in the cash stretch where the flat posture didn't just preserve capital but **demonstrably added value** — the regime filter sidestepped a −2.68% down week after correctly refusing a failed counter-trend flip into the FOMC. Docked from B for the persistent cadence gap (one committed session, no fresh regime read placed 12/7–12/10 during an FOMC week); the decision quality was sound, the operational hygiene was not.*
