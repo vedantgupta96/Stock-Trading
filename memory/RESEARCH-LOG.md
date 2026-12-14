@@ -2231,3 +2231,31 @@ Summary: with the index still ~12% below its October peak, the leaders have not 
 
 ### Decision
 **HOLD — no new trades. Regime ON and strengthening (+0.63%, 2nd consecutive ON read), but no setup clears the full gate.** `buy_gate.sh` confirms SPY (739.03) above its 20-day SMA (734.41) by +0.63%, so #1 passes — but a 20-name deterministic breakout/volume screen finds no valid setup: only `$TSLA` prints a breakout and it fails volume (~1.15×), has no pullback (1.3%) and no catalyst; every other leader is still below its pre-selloff high. The tape is a 2-day-old counter-trend bounce ~12% below the October peak, arriving into the November jobs report today (8:30 ET, after this run) and the FOMC on Dec 9. Book is **flat / 100% cash** ($99,147.92) — nothing to hold, no sell-side or stop maintenance. New buys this week 0/3, day-trades 0/3. **No urgent Discord alert (STEP 5): book is flat (no −8% or earnings flags) and regime did not flip today (stayed ON).** Cash stays put until a leader clears the full 11-check gate on a high-volume breakout and orderly 3–8% pullback — ideally after this week's binaries resolve and the ON read proves durable. Force nothing.
+
+## 2026-12-14 (Mon) — Market-Open Routine (pre-market entry missing → research run inline) — 🔴 REGIME OFF
+
+**Decision: HOLD — no new trades. Regime filter is OFF.** Authoritative deterministic Alpaca read (`buy_gate.sh`): **SPY 707.92 vs 20-day SMA 723.04 → BELOW by −2.09% → REGIME OFF**, so buy-gate #1 fails for everything and no candidates are evaluated (per routine STEP 2). The early-December OFF→ON flip (+0.41% on 12/02, +0.63% on 12/03–12/04) has fully reversed after a hawkish Fed. Book is **flat / 100% cash** ($99,147.92) — no positions, no sell-side review, no stop or time-stop maintenance. New buys this week 0/3, day-trades 0/3. Cash stays put. No pre-market research entry existed for today (pre-market routine did not run), so research was generated inline; no trades → no commit per routine STEP 7.
+
+### Market Regime Status — OFF (buy-gate #1 FAILS)
+- **Alpaca (deterministic, `buy_gate.sh`, authoritative):** `c1_regime: false [spy_close 707.92 vs spy_sma20 723.04]` → **REGIME OFF (−2.09%)**. 84 bars; last bar = Fri 12/11 close.
+- **The one-week ON flip has reversed.** Track: 12/02 +0.41% (flip ON), 12/03 +0.63%, 12/04 +0.63% (ON held), **12/11 −2.09% (flipped back OFF)**. The counter-trend bounce that briefly reclaimed the 20-day failed; SPY has broken back below on a sharp risk-off move.
+- SPY 707.92 is well below both its 20-day (723.04) and almost certainly its 200-day — a resumption of the downtrend, not a dip in an uptrend.
+
+### Account Snapshot (live Alpaca, paper)
+Equity: **$99,147.92** | Cash: **$99,147.92** | Positions: **0 (FLAT)** | Open orders: **0** | Day trades: **0/3** | balance_asof 2026-12-11
+- Flat / 100% cash since the 9/2 PLTR trailing-stop exit. Equity unchanged (nothing to mark).
+- New buys this week: 0/3 (week Mon 12/14 – Fri 12/18). Day-trade count 0/3.
+
+### Market Context (WebSearch — Gemini rate-limited 429)
+- **FOMC Dec 9: surprise 25bp rate HIKE (first since 2023) with hawkish forecasts.** Markets sold off: S&P 500 **−2.91% on Thu 12/10 to ~7,046.57**, its largest daily drop since 11/20, on rate + AI-financing fears. VIX spiked **+26.5% to ~26.2** on 12/10 (from ~20.7 post-FOMC). Risk-off backdrop.
+- **WTI crude / sector / pre-market movers:** no clean fresh read (Gemini 429; web results undated). Not decision-relevant to a flat book on a regime-OFF day.
+- **Earnings:** Book flat — moot.
+
+### Trade Ideas
+- **None evaluated.** Regime filter OFF → buy gate #1 fails for every candidate. Per strategy, "when the regime filter is off, the right answer is almost always cash." No breakout/volume screen run — moot.
+
+### Research-tooling note
+- **Gemini (`gemini.sh`) FAILED — HTTP 429 (rate-limited) → fell back to WebSearch** per routine. The regime decision rests on the deterministic Alpaca read (`buy_gate.sh`), unaffected by the web-tooling outage: SPY −2.09% below its 20-day → OFF. Unambiguous.
+
+### Decision
+**HOLD — no new trades. REGIME OFF (−2.09%).** The brief early-December ON flip reversed after the Dec 9 hawkish Fed hike and the 12/10 −2.91% rout; SPY (707.92) is back below its 20-day SMA (723.04). Buy-gate #1 fails for everything, so no candidates were evaluated. Book is flat / 100% cash — nothing to hold, no sell-side or stop maintenance. Cash stays put until the regime filter turns ON again and a leader clears the full 11-check gate on a high-volume breakout and orderly 3–8% pullback. Force nothing.
