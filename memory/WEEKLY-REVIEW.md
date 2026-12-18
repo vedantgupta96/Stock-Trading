@@ -266,3 +266,59 @@
 - **Watchlist:** energy (the week's only firm sector — XLE led 11/12) and any leader printing a *fresh* 3-month/52-week high on ≥1.5× 20-day volume with an orderly 3–8% pullback — but only after a fresh regime read confirms ON. Force nothing.
 
 ### Grade: C
+
+---
+
+## Week of DEC 14 – DEC 18
+
+*Fourteenth consecutive flat / 100% cash week since the 9/2 PLTR trailing-stop exit — equity has printed the identical $99,147.92 every session for ~15 weeks. The important contrast with recent reviews: the regime was **ON** this week (not OFF), so sitting in cash was a **setup-quality decision, not a regime mandate** — and the market had its best week in three, rallying **+3.3%**. Cadence was the thinnest it gets: only one session (Fri 12/18) ran the pre-market routine, and **no EOD snapshot was committed** this week (last committed EOD 12/07). No Friday recap was committed for the three intervening weeks (11/16–20, 11/23–27, 11/30–12/4, 12/7–11); the book was flat across all of them, regime OFF until the 12/3 flip, then ON.*
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting equity (Mon open) | $99,147.92 *(no committed 12/14 open snapshot; unchanged since the 9/2 exit — carried)* |
+| Ending equity (Fri close) | $99,147.92 *(live Alpaca, balance_asof 12/17; portfolio_value $99,147.92, 100% cash, 0 positions, 0 open orders)* |
+| Week return | $0.00 (0.00%) |
+| S&P 500 week return | **+3.3%** *(7,066.17 Fri 12/11 close → 7,301.33 Fri 12/18 close, +235.16 pts; best week in three. Tuesday 12/15 low ~12% below the ATH, then +1.2% Wed / +3.2% Thu / +1.5% Fri)* |
+| Trades taken | 0 (0 new buys, 0 closed) |
+| Win / Loss / Open | W:0 L:0 O:0 |
+| Win rate (closed only) | N/A (no closed trades) |
+| Best trade | N/A (no trades) |
+| Worst trade | N/A (no trades) |
+| Profit factor | N/A (no closed trades) |
+| Regime filter days | **5 ON / 0 OFF.** One fresh deterministic `buy_gate.sh` read placed (Fri 12/18: SPY 719.07 > 20d SMA 717.56, +0.21% → ON); 12/14–12/17 carried the last-read ON (from 12/04, +0.63%) — no committed routine those sessions. Regime ON continuously since the 12/03 OFF→ON flip. |
+
+### Closed Trades This Week
+| Symbol | Entry | Exit | P&L | Reason |
+|--------|-------|------|-----|--------|
+| — | — | — | — | No trades closed this week (last close was PLTR on 9/2, realized −$111.77). |
+
+### Open Positions at Week End
+| Symbol | Entry | Current | Unreal. P&L | Stop |
+|--------|-------|---------|-------------|------|
+| — | — | — | — | — |
+
+*100% cash — zero open positions, zero open orders ($99,147.92). Phase P&L −$852.08 (−0.85%) off the live $100k base.*
+
+### What Worked
+- **Capital fully preserved — zero drawdown, zero rule violations.** Equity flat (0.00%) with no losing trade, no stop breach, no gate violation; a clean risk record now holds for a fourteenth straight week.
+- **The one mechanical breakout was correctly declined, not chased.** The 20-name deterministic screen surfaced exactly one name clearing both #9 (breakout) and #10 (volume ≥1.5×): **`$AVGO`** (new high on 1.75× volume). It was correctly rejected — sitting 0.1% off its high (no 3–8% pullback → entry-timing FAIL), no documented fresh catalyst (#8), and earnings timing unconfirmed (Broadcom's fiscal Q4 reports mid-December → #7 fails closed when earnings can't be confirmed >10 td out). Buying a vertical new-high print with no pullback and possibly-imminent earnings is the textbook mistake the gate exists to prevent. The decline was right on the merits.
+- **The regime held ON through a hawkish FOMC and the pullback into it.** Despite the Dec 9 hawkish decision and a down prior week, SPY never closed back below its 20-day — the filter read the recovery correctly and kept #1 passing, so we were *permitted* to act (unlike the regime-OFF weeks), and the constraint was purely setup quality.
+
+### What Didn't Work
+- **Lagged a sharply up market with the regime ON — and this time cash was NOT regime-mandated.** The S&P rose **+3.3%** (its best week in three) while we sat 100% cash all five sessions. This is a materially weaker outcome than the regime-OFF up weeks (Nov 9–13's +2.5%), where the filter justified the cash. Here the regime was ON the whole week — #1 passed — so the only thing keeping us flat was the absence of a gate-clearing *pullback* setup. The opportunity cost is real and the "filter doing its job" defense does not fully apply.
+- **Cadence was the thinnest of the entire cash stretch.** Only **one** session (12/18) ran the pre-market routine; **zero** EOD snapshots were committed this week (last EOD 12/07). For four sessions (12/14–12/17) the regime was carried on the 12/04 read with no fresh confirmation. Equity was unchanged across every gap, but a +3.3% week with the regime ON is exactly the kind of tape that warrants screening *every* session, not one — the active screening the last several reviews called for did not happen.
+- **Idea flow remains structurally thin, and the entry-timing rule keeps vetoing the only mechanical PASSes.** For ~15 weeks no name has cleared the full 11-check gate on judgment. The recurring pattern — AMD (9/24–25), NVDA (10/2), now AVGO (12/18) — is a mechanical #9+#10 breakout PASS that gets declined on entry-timing because the leader is extended at its highs with no 3–8% pullback. The mega-cap complex is still 25–40% below prior highs (NVDA, GOOGL, ORCL), so clean breakout-on-pullback setups simply are not forming.
+
+### Key Lessons
+- **"Cash is correct by rule" did NOT hold this week — distinguish it from "no valid setup."** In the regime-OFF weeks, cash was mandated by the single highest-priority rule, which made lagging an up market defensible. This week the regime was ON: cash was a *setup-quality* judgment (no gate-clearing pullback), which is a genuine opportunity cost when the tape runs +3.3%. The decision was still correct (AVGO was an un-buyable chase; nothing else even broke out), but it should be named honestly as a cost, not dressed up as the filter working.
+- **The binding constraint is now entry-timing, not regime or volume.** With the regime back ON and AVGO printing a 1.75× breakout, the gate's blocker has shifted from #1 (regime) / #10 (volume) to **entry-timing** (the 3–8% pullback requirement) plus #7/#8 (earnings/catalyst). Leaders are breaking out *vertically* at highs with no pullback. The single trigger most likely to end the cash stretch cleanly is **AVGO pulling back 3–8% to a support (breakout pivot / 8–21 EMA) on light volume, with earnings confirmed behind it** — watch for exactly that, and do not relax the pullback rule to force the trade.
+- **Thin cadence is self-inflicted and recurs every review.** One pre-market and zero EOD snapshots in a week is the same process gap flagged since July. It did no P&L harm (flat book), but it means the account is governed by stale regime carries during the most actionable tape of the quarter.
+
+### Adjustments for Next Week
+- **No rule changes.** No rule has proven out for 2+ consecutive weeks or failed badly with data to justify a rulebook edit. The gate performed as designed (correctly declining the one extended breakout, AVGO, on entry-timing/earnings), so `memory/TRADING-STRATEGY.md` is left unchanged. The 14-week cash stretch is an idea-supply / market-quality + process outcome, not a rule failure. *Noted tension (not yet a change):* the entry-timing rule has now vetoed three mechanical PASSes (AMD, NVDA, AVGO) over the quarter — worth watching whether the 3–8%-pullback requirement is systematically too strict for this momentum regime, but there is **no data yet** showing the declined names would have worked, so no edit.
+- **Process focus (the binding issue, unchanged):** (1) run the **pre-market routine every session** and place a fresh `buy_gate.sh` regime read — do not carry stale; (2) commit an **EOD snapshot every session** to close the audit-trail gaps (none committed this week); (3) with the regime ON, run the full breakout/volume screen **every** session and be ready to act the moment a leader offers an orderly 3–8% pullback.
+- **Event-risk map:** the week's binaries (Nov NFP 12/4, FOMC 12/9) are **behind us**; the back half of December is typically light/holiday-thin (markets closed Fri 12/25). Thin liquidity can exaggerate moves — keep size at the $200-risk cap and force nothing into low-volume holiday sessions.
+- **Watchlist:** **`$AVGO`** is the lead candidate — the only legitimate high-volume breakout in the tape — but only on an orderly 3–8% pullback that holds support on light volume, with earnings **confirmed** >10 trading days out and a present-tense catalyst documented. Secondary: re-screen semis/AI leaders (NVDA/AMD) for a *fresh* 3-month/52-week high on ≥1.5× 20-day volume with a valid pullback. Only after a fresh regime read confirms ON. Force nothing.
+
+### Grade: C-
