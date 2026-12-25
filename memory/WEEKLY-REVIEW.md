@@ -266,3 +266,65 @@
 - **Watchlist:** energy (the week's only firm sector — XLE led 11/12) and any leader printing a *fresh* 3-month/52-week high on ≥1.5× 20-day volume with an orderly 3–8% pullback — but only after a fresh regime read confirms ON. Force nothing.
 
 ### Grade: C
+
+---
+
+## Week of DEC 21 – DEC 25
+
+*The streak-breaking week: after ~16 weeks / ~$0 of realized action, the book finally took a trade. **AVGO bought Tue 12/22 (6 sh @ $387.71)** — the first new position since the 9/2 PLTR trailing-stop exit — on a textbook pullback-to-pivot entry that cleared all 11 gate checks (GATE: PASS). It is held into the week's end, +2.75%, with the mandatory 12% trailing stop live. Markets closed Fri Dec 25 (Christmas); Thu Dec 24 was an early-close half-day (1:00 PM ET), so all Friday-close figures are the Thu 12/24 close. This was a 4-session trading week (12/21–12/24).*
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting equity (Mon open) | $99,147.92 *(flat / 100% cash going in — unchanged since the 9/2 exit; no committed 12/21 open snapshot)* |
+| Ending equity (Fri close) | $99,211.91 *(live Alpaca, balance_asof 12/24; portfolio_value $99,211.91)* |
+| Week return | +$63.99 (+0.06%) *(= AVGO's +$64 unrealized gain; the rest of the book is cash)* |
+| S&P 500 week return | +1.76% *(SPY IEX-feed proxy: 727.31 close Fri 12/18 → 740.08 close Thu 12/24; Gemini down 9th run, deterministic Alpaca bars used)* |
+| Trades taken | 1 (1 new buy — AVGO 12/22; 0 closed) |
+| Win / Loss / Open | W:0 L:0 O:1 (AVGO open) |
+| Win rate (closed only) | N/A (no closed trades) |
+| Best trade | AVGO +2.75% (open, unrealized) |
+| Worst trade | AVGO +2.75% (open — only trade) |
+| Profit factor | N/A (no closed trades) |
+| Regime filter days | 4 ON / 0 OFF *(fresh deterministic `buy_gate.sh` reads all four sessions: 12/21 +1.28%, 12/22 +1.58% / +1.0% at the buy, 12/23 +1.13%, 12/24 +1.83%; 12/25 market closed — not a trading day)* |
+
+### Closed Trades This Week
+| Symbol | Entry | Exit | P&L | Reason |
+|--------|-------|------|-----|--------|
+| — | — | — | — | No trades closed this week (last close was PLTR on 9/2, realized −$111.77). |
+
+### Open Positions at Week End
+| Symbol | Entry | Current | Unreal. P&L | Stop |
+|--------|-------|---------|-------------|------|
+| AVGO | $387.71 (6 sh, 12/22) | $398.38 (12/24 close) | +$64.00 (+2.75%) | 12% trailing GTC (order f0184ed3, stop $353.04, hwm $401.18) |
+
+*1/5 positions (1/2 Technology). Cash $96,821.63; long market value $2,390.28. Phase P&L −$788.09 (−0.79%) off the live $100k base.*
+
+### What Worked
+- **The 16-week discipline paid off with a clean entry, not a forced one.** For ~16 weeks the gate found nothing and the book stayed 100% cash (correctly). This week a genuine setup finally printed and the bot took it: AVGO broke out to a new all-time high on 12/17 (≥1.5× volume), pulled back an orderly ~4.6% into the 12/22 open holding the $380.79 breakout pivot — the exact pullback-to-support entry the strategy waits for — and the full 11-check gate returned PASS. Patience was the edge *and* so was acting the moment the setup qualified.
+- **Risk control was textbook.** Position sized to ~$186 initial risk (under the $200 hard cap); the mandatory 12% trailing-stop GTC was placed immediately at the fill and has ratcheted up with the price (stop $341.24 → $353.04 as hwm rose to $401.18). No mental stop, no oversize, no averaging.
+- **Regime posture was earned, not assumed — every session.** Fresh `buy_gate.sh` reads were placed all four trading days (not carried stale), confirming ON (+1.28% → +1.83%). The entry was taken under a current, confirmed ON read, directly addressing the stale-regime failure mode flagged in the 10/19–23 review.
+- **Real-time documentation.** The 12/22 entry was logged at the moment of the fill (market-open addendum with fill price, stop order id, sizing, catalyst) — the exact fix for the "undocumented exit reconstructed from cash" complaint that recurred through the summer reviews.
+- **No chasing into the binaries.** The bot held AVGO through the Wed 12/23 PCE print and the thin half-day holiday tape without adding a second position into either — correct given no other name cleared the gate.
+
+### What Didn't Work
+- **Headline week-return still lagged the index (+0.06% vs +1.76%).** With only ~2.4% of equity deployed, the book captured little of a strong +1.76% SPY week. The one position is *outperforming* (+2.75%), but a single small slice can't move a 97%-cash book — the structural opportunity-cost pattern persists until capital is more fully deployed on additional qualifying setups.
+- **Idea flow is still a single name.** AVGO remains the *only* large-cap leader to have reclaimed a fresh high on confirming volume; the entire mega-cap complex (NVDA, GOOGL, ORCL, META, MSFT) is still 20–40% below pre-selloff highs and fails c9. The drought broke with one name, not a basket — there is no deep bench of in-gate candidates yet.
+- **Research tooling degraded all week.** `gemini.sh` has been HTTP 429 rate-limited for 9 consecutive runs; VIX/sector/mover color is stale/undated. Decisions held up only because the deterministic Alpaca reads (`buy_gate.sh`, live positions/orders) are independent of the web outage — but the qualitative macro/sector read is effectively blind and should be restored.
+- **EOD-snapshot cadence remains thin.** The key reads (regime each session, the entry) were all fresh and committed, but routine EOD snapshots are still sparse (last committed EOD before 12/24 was 12/07). The audit trail that matters most was captured this week; the daily-snapshot gap is a lingering, lower-stakes process item.
+
+### Key Lessons
+- **"Cash is correct" and "act decisively" are the same discipline, viewed at two different moments.** Sixteen weeks of patience were not timidity — they were the precondition for taking AVGO cleanly the instant it offered a 3–8% pullback to pivot on confirmed volume. The lesson the summer reviews kept circling (don't force a chase; don't also freeze when a real setup appears) resolved correctly this week.
+- **One small position can't close the index gap — the next job is bench depth, not a bigger bet.** The fix for the recurring opportunity-cost lag is *more qualifying setups* (up to the 5-position / 3-new-per-week limits), each risk-capped — not upsizing AVGO or loosening the gate. Keep screening every ON session for a second name that clears c9+c10 with a documented catalyst and an orderly pullback.
+- **Deterministic reads are the backbone when web tooling fails.** Nine straight runs with Gemini down and every regime/breakout/volume/sizing decision still stood, because they rest on `buy_gate.sh` and live Alpaca data. Worth preserving that design; worth also fixing the Gemini quota so macro/sector context returns.
+
+### Adjustments for Next Week
+- **No rule changes.** Nothing has proven out for 2+ consecutive weeks or failed badly with data to justify a rulebook edit; the gate and the regime filter performed exactly as designed (sat out 16 weeks of nothing, then passed a genuine setup), so `memory/TRADING-STRATEGY.md` is left unchanged. AVGO is a 2-day-old position — far too new to inform any rule.
+- **Position management (binding):** HOLD AVGO and let the 12% trailing stop work (stop $353.04). Watch the winner-tighten tiers — at +15% from entry (~$445.87) tighten to a 7% trail; at +20% (~$465.26) tighten to 5%. Hard −8% cut line ~$356.70. Time stop 2027-01-14 (close if < +5% by then — currently +2.75%, so this clock is live and worth watching). No averaging down.
+- **Process focus:** (1) restore `gemini.sh` (9 consecutive 429s) so macro/VIX/sector context returns; (2) keep placing a fresh `buy_gate.sh` regime read every session (working — don't let it slip); (3) commit an EOD snapshot every session to close the daily audit-trail gap.
+- **Event-risk map:** holiday wind-down into year-end; next full session Mon 12/28 (Fri 12/26 is a normal session). Earnings calendar quiet until mid-January (AVGO next reports ~mid-March, ~52 td out — no earnings exit risk). No major data binaries in the immediate holiday window; the year-end/Santa-Claus seasonal bid is the backdrop.
+- **Watchlist:** a *second* qualifying name — any leader printing a fresh 3-month/52-week high on ≥1.5× 20-day volume with a documented catalyst and an orderly 3–8% pullback, with earnings >10 td out. Up to 2 more new trades available this week's successor (3/week cap) and 4 more position slots. Force nothing; the bar that broke the drought is the bar to keep.
+
+### Grade: B+
+
+*Best week in the review history: a disciplined, fully-documented, risk-capped entry that ended a 16-week drought on a textbook setup, with the regime earned fresh every session and the mandatory stop live. Held back from an A only because the result is a single small, still-unrealized position — the headline week return (+0.06%) badly trailed a +1.76% index, and idea flow remains one name deep.*
