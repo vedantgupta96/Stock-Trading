@@ -2530,3 +2530,66 @@ Summary: the mega-cap complex (NVDA, GOOGL, ORCL still 20–40% under prior high
 
 ### Decision
 **HOLD — no new trades. Regime ON (+1.83%, strengthened through PCE). Hold `$AVGO` (6 sh, +3.30%) with its live 12% trailing stop (stop $352.60); no sell-side rule triggered, earnings behind us, thesis intact.** `buy_gate.sh` confirms SPY (734.48) above its 20-day SMA (721.25) by +1.83% → #1 passes. The only name clearing breakout+volume is the `$AVGO` already held; every other leader is below its pre-selloff high (#9 FAIL) or lacks volume confirmation (#10 FAIL), so there is no new in-gate entry — and even if one appeared, initiating into a thin half-day holiday session would be poor timing. Book is **1/5 positions (AVGO, 1/2 Technology)**, new buys this week 1/3, day-trades 0/3. **No urgent Discord alert (STEP 5): AVGO +3.30% (no −8%), no earnings ≤3d, regime did not flip (ON→ON, margin widened).** Let the trailing stop do its job; keep ~$96.8k cash dry for a clean in-gate setup when the full session resumes Mon 12/28. Force nothing.
+
+## 2026-12-25 (Fri) — Pre-Market Routine — 🟢 REGIME ON (+2.44%, strongest read of the recovery) — ⛔ MARKET CLOSED (Christmas)
+
+> **MARKET CLOSED — Christmas Day (Fri 12/25).** NYSE/Nasdaq closed; no orders can be placed today regardless of any read. This is a research/bookkeeping run only. Next session: Mon 12/28 (normal full session). All decision-relevant reads rest on the deterministic Alpaca data (`buy_gate.sh`, live positions/orders); the last bar is Thu 12/24's close (`balance_asof 2026-12-24`). Gemini (`gemini.sh`) remains HTTP 429 rate-limited (9th consecutive run); WebSearch fallback returned only stale pre-holiday (≤12/23) data, so web context is treated as ~2 sessions stale and non-authoritative.
+
+### Market Regime Status — ON (buy-gate #1 PASSES) — margin widened to +2.44%
+- **Alpaca (deterministic, `buy_gate.sh`, authoritative):** `c1_regime: true [spy_close 740.08 vs spy_sma20 722.42]` → **REGIME ON (+2.44%)**. (84 bars; last bar = Thu 12/24 close, the Christmas-Eve early-close half-day; `balance_asof 2026-12-24`.) Market closed today, so this is the freshest available bar and it governs the next session.
+- **Strongest ON read of the recovery.** SPY rose from the 12/24 research read of 734.48 (12/23 close) to 740.08 (12/24 close), +0.76%, while the 20-day SMA ticked up 721.25 → 722.42 → the ON margin widened from +1.83% to **+2.44%**. Track: 12/02 +0.41% (flip ON), 12/03 +0.63%, 12/17 +0.21%, 12/18 +0.21%, 12/21 +1.28%, 12/22 +1.58%, 12/23 +1.13% (eased), 12/24 +1.83%, **12/25 +2.44% (ON, widened again — new recovery high)**.
+- Comfortable and widening cushion above the 20-day line; the single highest-priority rule says long-eligible. ON → #1 passes. The next read governs; do not anticipate.
+
+### Account Snapshot (live Alpaca, paper)
+Equity: **$99,211.91** | Cash: **$96,821.63** | Buying power: $393,979.30 (4×) / RegT $196,033.54 | Positions: **1 (AVGO)** | Open orders: **1 (AVGO trailing stop)** | Day trades: **0/3** | PDT: false | last_equity $99,211.91 | balance_asof 2026-12-24
+- Day P&L **$0.00 (0.00%)** — market closed today (Christmas), `last_equity` equals `equity`, no bar printed. The AVGO mark is held at the 12/24 close ($398.38, `change_today 0`).
+- Third session holding `$AVGO` since the 12/22 market-open entry (6 sh @ $387.713). Long market value $2,390.28; unrealized **+$64.00 (+2.75%)** (mark $398.38, the 12/24 close). Phase P&L vs the live $100k base ≈ **−$788.09 (−0.79%)** — drawdown narrowed by AVGO's unrealized gain.
+- **New buys this week: 1/3** (holiday-shortened week Mon 12/21 – Fri 12/25; today 12/25 CLOSED). Day-trade count 0/3, PDT false. Room for up to 2 more new trades if a clean in-gate setup appears — but the week effectively closes today (next session Mon 12/28 is a new week).
+- Risk budget: 1.5% × $99,211.91 = $1,488 → hard-capped at **$200 risk/trade** → $200 / 8% stop = **$2,500 max notional**.
+
+### Held Position Review — `$AVGO` (6 sh @ $387.713)
+- **Mark $398.38 (12/24 close) | unrealized +$64.00 (+2.75%) | intraday $0.00 (market closed).** No sell-side rule triggered:
+  - **−8% cut line ≈ $356.70** — far below; current mark is +2.75% above entry. No action.
+  - **12% trailing stop GTC LIVE** — order `f0184ed3`, trail 12%, stop **$353.0384**, hwm **$401.18**. Mandatory stop confirmed in place; `expires_at 2027-03-22`. Trailing stops do not act while the market is closed — overnight/holiday gaps can bypass them; the hard −8% cut (~$356.70) is the manual backstop on the Monday reopen.
+  - **Winner-tighten tiers** (+15% → 7%, +20% → 5%): N/A, position is +2.75% (below the +15% first tier). No stop change.
+  - **Time stop** (15 td, <+5%): clock started 12/22 → ~3 td elapsed; deadline ~2027-01-14. Not close. At +2.75% it is currently under the +5% bar, but ~12 td remain — no action yet.
+  - **Earnings:** reported Dec 9 (behind us); next ~mid-March 2027 (~51 td out). No earnings exit flag (not within 10 td, and nowhere near the 3-day urgent-alert window).
+  - **Thesis:** intact — AVGO's fresh all-time-high breakout (hwm $401.18) on the Dec 9 AI-semi beat + raised guide + $20B buyback, the 12/21 OpenAI custom-chip financing-guarantee deal, and the 12/20 UBS / 12/22 Wells Fargo 2027 top-pick calls. No new 12/24–12/25 news found (holiday; web stale). **Verdict: HOLD, let the trailing stop work.**
+
+### Market Context
+- **S&P 500 at a recovery high into year-end.** SPY 740.08 (12/24 close), regime margin +2.44% (strongest ON of the recovery). Santa-Claus-rally window / year-end seasonal bid intact; market digested the Nov PCE print (Wed 12/23) without derailing the uptrend.
+- **VIX:** no fresh same-day read (market closed; Gemini 429; web stale). Latest datable closes ~**17.0–17.4 (Dec 18–23)**, down sharply from the 11/20 spike (~35.9) → calm vol backdrop, consistent with regime strength. Treat exact level as ~2 sessions stale.
+- **WTI crude:** no fresh read (market closed; Gemini 429). Not decision-relevant to a 1-position tech book.
+- **Economic calendar:** holiday — market CLOSED today (Christmas). The week's major release (Nov PCE / Personal Income & Spending / final Q3 GDP / durable goods) printed Wed 12/23; the 12/24-close regime read widening to +2.44% shows the tape absorbed it without threatening the uptrend. Next notable macro: nothing major before the Jan FOMC; earnings calendar quiet until mid-January.
+- **Earnings:** `$AVGO` fiscal-Q4 (Dec 9) confirmed behind us; next ~mid-March. No held-position earnings in the next 10 td.
+
+### Sector Momentum
+- **No clean fresh same-day sector read** (market closed; Gemini 429, 9th consecutive run; web recaps stale/undated). The deterministic breakout screen (12/24 close bars) shows `$AVGO` remains the only large-cap leader that has reclaimed a fresh high on confirming volume; the rest remain high-volume churn below prior highs, not leadership. No clean actionable pocket beyond the held `$AVGO`.
+
+### Earnings Watch (held positions reporting within 10 trading days)
+- **`$AVGO` — none** (reported Dec 9, ~51 td to next). No exit flag; not within the 3-day urgent-alert window either.
+
+### Pre-market movers scan
+- **No reliable fresh read** (market closed; Gemini 429; WebSearch returned only undated/stale ≤12/23 data). Idea generation done deterministically via `buy_gate.sh` breakout/volume on liquid leaders (below).
+
+### Trade Ideas (regime ON → ideas screened; no NEW name clears the gate; market closed anyway)
+Deterministic breakout/volume screen (`buy_gate.sh`, Alpaca bars, 12/24 close) across liquid large-cap leaders. A valid *entry* needs #9 (breakout) AND #10 (volume ≥ 1.5×) AND #8 (catalyst) AND #7 (earnings >10 td) AND an orderly 3–8% pullback. Results:
+
+- **`$AVGO`** — ALREADY HELD. Full gate returns **PASS** (breakout last-5 high 402.89 > prior 389.64; volume 1,507,882 ≥ 1,422,301 threshold = 1.59×; regime ON; earnings behind; catalyst documented). But: (a) no *additional* buy — 1/2 Technology slot used, no reason to add to a 3-day-old position; and (b) `pullback_pct` is just **1.1%** (mark 398.38 vs high 402.89), so AVGO is extended, NOT in the 3–8% pullback-to-support entry band — a fresh entry here would be chasing, which the entry-timing rule forbids.
+- **Everything else — FAIL (no name clears BOTH #9 and #10):** the mega-cap complex remains 20–40% under prior highs (`$NVDA` 145.91 vs 243.34, `$GOOGL` 296.65 vs 364.09, `$ORCL` 126.00 vs 170.60, `$META`, `$MSFT`, `$JPM` all below prior highs); `$GE` an unconfirmed thin-volume poke; `$V`/`$AAPL` volume-OK but still below prior highs (#9 FAIL). No fresh confirmed breakouts.
+
+Summary: `$AVGO` remains the single legitimate high-volume breakout and we already hold it (and it is now extended, not in a buyable pullback). No new in-gate entry available — and the market is closed today regardless.
+
+### STOCK Act scan (idea-generation only — never a buy reason)
+- **Not materially run** (Gemini rate-limited; moot — no non-held name clears #9+#10, so no surfaced disclosure name could reach a buy without independently clearing the full 11-check gate anyway). Disclosures lag ~45 days, omit size/exits, frequently options (never traded). No names carried forward.
+
+### Research-tooling note
+- **Gemini (`gemini.sh`) FAILED — HTTP 429 (rate-limited) on every query → fell back to native WebSearch** per routine STEP 3 (9th consecutive run with Gemini down). WebSearch gave no clean same-day read (market closed; VIX/sectors/PCE all stale/undated, several conflated with 2025 data). **The regime, breakout, volume, and position-management decisions rest entirely on the deterministic Alpaca reads (`buy_gate.sh`, live positions/orders), which are unaffected by the web-tooling outage.** Consider whether the Gemini key/quota needs attention — 9 consecutive 429s suggests the free-tier quota is exhausted or the key needs review (operator action, not a trading decision).
+
+### Risk Factors
+- **Holiday gap risk / stops dormant.** Market closed today (Christmas); the next session is Mon 12/28. Trailing stops do not act while closed — an adverse holiday-weekend gap could open AVGO below the $353.04 trailing stop. Defense: the stop re-arms at the reopen and the hard −8% cut (~$356.70) is a manual backstop; no averaging down if it gaps.
+- **`$AVGO` single-name concentration / post-run extension.** The sole position is an extended, high-beta AI-semi name sitting ~1% off a fresh all-time high. Managed by the mandatory 12% trailing stop (stop $353.04, ratcheting) + hard −8% cut. If it breaks support on heavy volume or the catalyst inverts, cut per the rulebook — don't hope.
+- **Young/narrow breadth on the index recovery.** The ON regime is driven by a year-end bid with mega-cap breadth still thin (most leaders 20–40% below prior highs). A January reversal is a live risk; the regime filter + trailing stop are the defenses. Re-confirm regime on the 12/28 pre-market read before any entry.
+
+### Decision
+**HOLD — no new trades. Market CLOSED (Christmas); no orders possible regardless.** Regime ON (+2.44%, strongest read of the recovery). Hold `$AVGO` (6 sh, +2.75%) with its live 12% trailing stop (stop $353.04, hwm $401.18); no sell-side rule triggered (−8%/time/earnings/thesis all clear), earnings behind us, thesis intact. `buy_gate.sh` confirms SPY (740.08) above its 20-day SMA (722.42) by +2.44% → #1 passes, and AVGO's full gate returns PASS — but it is already held, the Technology slot logic says no add, and at a 1.1% pullback it is extended (outside the 3–8% entry band), so there is no new in-gate entry; every other leader is below its pre-selloff high (#9 FAIL) or lacks volume (#10 FAIL). Book is **1/5 positions (AVGO, 1/2 Technology)**, new buys this week 1/3, day-trades 0/3. **No urgent Discord alert (STEP 5): AVGO +2.75% (no −8%), no earnings ≤3d (next ~mid-March), regime did not flip (ON→ON, margin widened +1.83%→+2.44%).** Let the trailing stop do its job; keep ~$96.8k cash dry for a clean in-gate setup when the full session resumes Mon 12/28. Force nothing.
