@@ -2530,3 +2530,68 @@ Summary: the mega-cap complex (NVDA, GOOGL, ORCL still 20–40% under prior high
 
 ### Decision
 **HOLD — no new trades. Regime ON (+1.83%, strengthened through PCE). Hold `$AVGO` (6 sh, +3.30%) with its live 12% trailing stop (stop $352.60); no sell-side rule triggered, earnings behind us, thesis intact.** `buy_gate.sh` confirms SPY (734.48) above its 20-day SMA (721.25) by +1.83% → #1 passes. The only name clearing breakout+volume is the `$AVGO` already held; every other leader is below its pre-selloff high (#9 FAIL) or lacks volume confirmation (#10 FAIL), so there is no new in-gate entry — and even if one appeared, initiating into a thin half-day holiday session would be poor timing. Book is **1/5 positions (AVGO, 1/2 Technology)**, new buys this week 1/3, day-trades 0/3. **No urgent Discord alert (STEP 5): AVGO +3.30% (no −8%), no earnings ≤3d, regime did not flip (ON→ON, margin widened).** Let the trailing stop do its job; keep ~$96.8k cash dry for a clean in-gate setup when the full session resumes Mon 12/28. Force nothing.
+
+---
+
+## 2026-12-28 (Mon) — Pre-Market Routine — 🟢 REGIME ON (+2.45%, strengthening; full session resumes)
+
+### Market Regime Status — ON (buy-gate #1 PASSES) — margin widened to +2.45%
+- **Alpaca (deterministic, `buy_gate.sh`, authoritative):** `c1_regime: true [spy_close 740.08 vs spy_sma20 722.42]` → **REGIME ON (+2.45%)**. Governs per strategy. (82 bars; last bar = Fri 12/26 close — first full session after the Christmas closure.)
+- **Strengthening into year-end.** SPY rose from the 12/24 read of 734.48 to 740.08 (+0.8%) while the 20-day SMA ticked up 721.25 → 722.42 → the ON margin widened from +1.83% to **+2.45%**, the strongest ON read of the entire recovery. Track: 12/02 +0.41% (flip ON), 12/03 +0.63%, 12/17 +0.21%, 12/18 +0.21%, 12/21 +1.28%, 12/22 +1.58%, 12/23 +1.13% (eased), 12/24 +1.83%, **12/28 +2.45% (ON, widened further)**. The Santa-Claus-window seasonal bid continues; the uptrend is durable (~4 weeks ON).
+- Comfortable cushion well above the 20-day line → #1 passes. The next read governs; do not anticipate.
+
+### Account Snapshot (live Alpaca, paper)
+Equity: **$99,182.63** | Cash: **$96,821.63** | Buying power: $393,897.32 (4×) / RegT $196,004.26 | Positions: **1 (AVGO)** | Open orders: **1 (AVGO trailing stop)** | Day trades: **0/3** | PDT: false | last_equity $99,211.91 | balance_asof 2026-12-25
+- Holding `$AVGO` since the 12/22 market-open entry (6 sh @ $387.713). Long market value $2,361.00; unrealized **+$34.72 (+1.49%)** (current $393.50), intraday **−$29.28 (−1.225%)** (AVGO closed 12/26 at $393.50 vs 12/24 close $398.38). Day equity move vs last_equity $99,211.91 = **−$29.28 (−0.03%)**, exactly AVGO's intraday move. Phase P&L vs the live $100k base ≈ **−$817.37 (−0.82%)**.
+- **New buys this week: 0/3** (new week Mon 12/28 – Fri 1/1; Fri 1/1 closed for New Year's Day). The 12/22 AVGO buy was last week. Day-trade count 0/3, PDT false. Room for up to 3 new trades this week if a clean in-gate setup appears.
+- Risk budget: 1.5% × $99,182.63 = $1,488 → hard-capped at **$200 risk/trade** → $200 / 8% stop = **$2,500 max notional**.
+
+### Held Position Review — `$AVGO` (6 sh @ $387.713)
+- **Current $393.50 | unrealized +$34.72 (+1.49%) | intraday −$29.28 (−1.225%).** No sell-side rule triggered:
+  - **−8% cut line ≈ $356.70** — far below; current price is +1.49% above entry. No action.
+  - **12% trailing stop GTC LIVE** — order `f0184ed3`, trail 12%, stop **$353.0384**, hwm **$401.18** (unchanged from 12/24 — AVGO eased off the high over the 12/26 session, so the ratchet held; a trailing stop never moves down). Mandatory stop confirmed in place. Stop sits ~10.3% below the current $393.50, so no 3%-proximity issue.
+  - **Winner-tighten tiers** (+15% → 7%, +20% → 5%): N/A, position is +1.49% (below the +15% first tier). No stop change.
+  - **Time stop** (15 td, <+5%): clock started 12/22 → ~4 td elapsed (12/22, 23, 24, 26); today 12/28 is td ~5; deadline ~2027-01-14. ~10 td remain. (At +1.49% it is under the +5% bar, but ample time remains — no action yet.)
+  - **Earnings:** reported Dec 9 (behind us); next ~mid-March (~50 td out). No earnings exit flag.
+  - **Thesis:** intact — AVGO's Dec 9 AI-semi beat + raised FY27 guide + $20B buyback (web-confirmed FY26 rev $106.5B +67%, dividend raised to $0.72), the 12/21 OpenAI custom-chip financing-guarantee deal, and the UBS/Wells Fargo 2027 top-pick calls remain the drivers. The −1.2% 12/26 drift is noise in a thin post-holiday tape, not a thesis break. **Verdict: HOLD, let the trailing stop work.**
+
+### Market Context
+- **S&P 500 strengthening.** SPY 740.08 (12/26 close) up ~0.8% from the 12/24 read, regime margin +2.45% (strongest ON read of the recovery). Year-end seasonal bid intact.
+- **VIX:** no clean same-day read (Gemini rate-limited). Latest datable web reads: ~**16.7–17.4 (Dec 23)**, in the 15–20 "normal/calm" band, down on the hotter-than-expected inflation print that day → calm vol backdrop consistent with regime strength. Treat exact level as ~2–3 sessions stale.
+- **WTI crude:** no fresh read today (Gemini 429; not decision-relevant to a 1-position tech book).
+- **Economic calendar — thin year-end week:** Web previews describe a light holiday-wind-down week headlined by **FOMC minutes and China PMI**; **markets closed Fri Jan 1** (New Year's Day). No confirmed major US binary (no NFP, no FOMC decision) this week. Next jobs report / FOMC are January events. Low-event backdrop favors letting the trailing stop work over forcing activity.
+- **Earnings:** `$AVGO` fiscal-Q4 (Dec 9) confirmed behind us; next ~mid-March. No held-position earnings in the next 10 td.
+
+### Sector Momentum
+- **No clean fresh same-day sector read** (Gemini 429; web recaps dated to the 12/14–18 week). Most recent full-week datable read: **Technology led (+9.12%)** the week ending 12/18 with the S&P +3.33% to ~7,301; Communication Services strong; defensives and energy lagged week-over-week (though **Energy remains the YTD leader ~+40%**, Comm Services the YTD laggard). Tech/semis leadership is consistent with the held `$AVGO` thesis. The deterministic breakout screen (below) found no actionable new leadership pocket beyond the held `$AVGO`.
+
+### Earnings Watch (held positions reporting within 10 trading days)
+- **`$AVGO` — none** (reported Dec 9, ~50 td to next). No exit flag.
+
+### Pre-market movers scan
+- **No reliable fresh web read** (Gemini 429; WebSearch returned undated/conflicting AVGO quotes contradicted by the live Alpaca print of $393.50). Idea generation done deterministically via `buy_gate.sh` breakout/volume on liquid leaders (below).
+
+### Trade Ideas (regime ON → ideas screened; no NEW name clears the gate)
+Deterministic breakout/volume screen (`buy_gate.sh`, Alpaca bars, 12/26 close) across liquid large-cap momentum leaders. A valid *entry* needs #9 (breakout, 3-mo/52-wk high in last 5 td) AND #10 (volume ≥ 1.5× 20-day avg) AND #8 (present-tense catalyst) AND #7 (earnings >10 td) AND an orderly 3–8% pullback. Results:
+
+- **`$AVGO`** — ALREADY HELD. Still the only name clearing breakout+volume (last-5 high 402.89; 1.5×+ volume confirmed); full gate PASSES. No *additional* AVGO buy — 1/2 Technology slot used and no reason to add to the position; pullback now only ~1.1% (outside the 3–8% add band anyway).
+- **Everything else — FAIL (no name clears BOTH #9 and #10):**
+  - `$AMZN` — c9 breakout **True** (274.28 near last-5 high 275.545) but **c10 volume FAIL** → unconfirmed, and pullback only 0.5% (outside 3–8% band). Rejected.
+  - `$PLTR` — c10 volume **True** but **c9 breakout FAIL** (208.21 below last-5 high 210.76). Rejected.
+  - Fail both #9 and #10: `$NVDA` (141.85 vs 145.91), `$TSLA` (393.4 vs 406.02), `$AMD` (481.58 vs 515.63), `$MSFT` (466.79 vs 466.82), `$GOOGL` (293.04 vs 296.65), `$META` (737.59 vs 744.51).
+
+Summary: no non-held name clears both the breakout and the volume filter. `$AVGO` remains the single legitimate high-volume breakout and we already hold it. **No new in-gate entry available today.**
+
+### STOCK Act scan (idea-generation only — never a buy reason)
+- **Not materially run** (Gemini rate-limited; idea-generation only and moot — no non-held name clears #9+#10, so no surfaced disclosure could reach a buy without independently clearing the full 11-check gate anyway). Disclosures lag ~45 days, omit size/exits, frequently options (never traded). No names carried forward.
+
+### Research-tooling note
+- **Gemini (`gemini.sh`) FAILED — HTTP 429 (rate-limited) → fell back to native WebSearch** per routine STEP 3 (now 9th consecutive run with Gemini down). WebSearch gave only dated/stale reads (VIX ~12/23, sectors ~12/18). **Regime, breakout, volume, and position-management decisions rest entirely on the deterministic Alpaca reads (`buy_gate.sh`, live positions/orders), which are unaffected by the web-tooling outage.**
+
+### Risk Factors
+- **`$AVGO` single-name concentration.** The sole position is an extended, high-beta AI-semi name. Managed by the mandatory 12% trailing stop (stop $353.04, hwm $401.18) + hard −8% cut (~$356.70); no averaging down. If it breaks support on heavy volume or the catalyst inverts, cut per the rulebook — don't hope.
+- **Thin post-holiday / year-end tape.** Low-liquidity sessions through New Year's are gap-prone with exaggerated moves — a poor environment to initiate a new position. Patience over activity; a held book with a live trailing stop is well-positioned regardless.
+- **Tooling blind spot.** Gemini down 9 straight runs; qualitative market color is stale. The deterministic gate is intact, but a fresh adverse macro headline could be under-weighted in the narrative — the trailing stop and −8% cut are the defense.
+
+### Decision
+**HOLD — no new trades. Regime ON (+2.45%, strongest read of the recovery). Hold `$AVGO` (6 sh, +1.49%) with its live 12% trailing stop (stop $353.04); no sell-side rule triggered, earnings behind us, thesis intact.** `buy_gate.sh` confirms SPY (740.08) above its 20-day SMA (722.42) by +2.45% → #1 passes. The only name clearing breakout+volume is the `$AVGO` already held; every screened leader fails #9 and/or #10 (AMZN lacks volume, PLTR lacks breakout, the rest fail both), so there is no new in-gate entry — and a thin year-end tape argues for patience regardless. Book is **1/5 positions (AVGO, 1/2 Technology)**, new buys this week 0/3, day-trades 0/3. **No urgent Discord alert (STEP 5): AVGO +1.49% (no −8%), no earnings ≤3d, regime did not flip (ON→ON, margin widened).** Let the trailing stop do its job; keep ~$96.8k cash dry for a clean in-gate setup. Force nothing.
