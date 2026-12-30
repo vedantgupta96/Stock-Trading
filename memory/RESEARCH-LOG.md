@@ -2594,3 +2594,48 @@ Summary: no non-held name clears BOTH #9 and #10. The three marginal new highs (
 
 ### Decision
 **HOLD — no new trades. Regime ON (+1.86%, firm). Hold `$AVGO` (6 sh, +1.81%) with its live 12% trailing stop (stop $353.04); no sell-side rule triggered, earnings behind us, thesis intact.** `buy_gate.sh` confirms SPY (736.21) above its 20-day SMA (722.79) by +1.86% → #1 passes. No non-held name clears breakout+volume: the only three new highs (AMZN, V, GE) all fail the 1.5× volume filter (#10), and every other leader is below its pre-selloff high (#9) — so there is no new in-gate entry, and initiating into a thin year-end tape would be poor timing regardless. Book is **1/5 positions (AVGO, 1/2 Technology)**, new buys this week 0/3, day-trades 0/3. **No urgent condition: AVGO +1.81% (no −8%), no earnings ≤10d, regime did not flip (ON→ON).** Let the trailing stop do its job; keep ~$96.8k cash dry for a clean in-gate setup. Force nothing.
+
+## 2026-12-30 (Wed) — Market-Open Routine (pre-market research run INLINE; today's pre-market entry was missing) — 🔵 REGIME ON (+1.87%), HOLD
+
+### Why this entry exists / tooling note
+- **No pre-market research entry for today (nor for Tue 12/29).** The last committed research entry is 12/28; the companion pre-market routine did not produce/commit one for 12/29 or today. Per market-open STEP 1 ("if today's entry is missing, run the pre-market research steps inline; never trade without documented research"), full research was run inline here off the deterministic Alpaca reads, which are authoritative and unaffected by the missing companion run.
+- **Gemini (`gemini.sh`) FAILED — HTTP 429 (rate-limited), 10th consecutive run → fell back to native WebSearch.** Web gave no clean same-day read on prior runs (stale/undated/2025-conflated); not re-chased today because it is not decision-relevant to a 1-position HOLD. Regime, breakout, volume, sizing, and position reads all come from `buy_gate.sh` / live Alpaca positions+orders.
+
+### Market Regime Status — ON (buy-gate #1 PASSES) — margin +1.87%
+- **Alpaca (deterministic, `buy_gate.sh`, authoritative):** `c1_regime: PASS [SPY 736.52 vs SMA20 722.98]` → **REGIME ON (+1.87%)**. Governs per strategy. (84 bars; last bar = Mon 12/29 close; balance_asof 2026-12-29.)
+- Track: 12/21 +1.28%, 12/22 +1.58%, 12/23 +1.13%, 12/24 +1.83%, 12/28 +1.86%, **12/30 +1.87% (ON, firm)**. Durable multi-week ON (flipped ON ~12/03 off the 11/20 low). ON today → #1 passes. The next read governs; do not anticipate a flip.
+
+### Account Snapshot (live Alpaca, paper)
+Equity: **$99,220.43** | Cash: **$96,821.63** | Buying power: $394,003.16 (4×) / RegT $196,042.06 | Positions: **1 (AVGO)** | Open orders: **1 (AVGO trailing stop)** | Day trades: **0/3** | PDT: false | last_equity $99,209.51 | balance_asof 2026-12-29
+- Holding `$AVGO` (6 sh @ $387.713) since the 12/22 entry. Long market value $2,398.80; unrealized **+$72.52 (+3.12%)** (current $399.80); intraday **+$10.92 (+0.46%)** (lastday $397.98). Phase P&L vs the live $100k base ≈ **−$780 (−0.78%)**.
+- **New buys THIS week: 0/3** (week Mon 12/28 – Fri 1/1, with 1/1 New Year's Day closed; the 12/22 AVGO buy was last week). Day-trade count 0/3, PDT false. Room for up to 3 new trades this week if a clean in-gate setup appears.
+- Risk budget: 1.5% × $99,220 = $1,488 → hard-capped at **$200 risk/trade** → $200 / 8% stop = **$2,500 max notional**.
+
+### Held Position Review — `$AVGO` (6 sh @ $387.713)
+- **Current $399.80 | unrealized +$72.52 (+3.12%) | intraday +$10.92 (+0.46%).** No sell-side rule triggered:
+  - **−8% cut line ≈ $356.70** — far below; current price is +3.12% above entry. No action.
+  - **12% trailing stop GTC LIVE** — order `f0184ed3`, trail 12%, stop **$356.972**, hwm **$405.65** (ratcheted up on new highs), qty_available 0 (all 6 sh committed to the stop). Mandatory stop confirmed in place and tracking the high.
+  - **Winner-tighten tiers** (+15% → 7%, +20% → 5%): N/A, +3.12% (below the +15% first tier). No stop change.
+  - **Time stop** (15 td, <+5%): clock started 12/22 → ~6 td elapsed; deadline ~2027-01-14. ~9 td remain; at +3.12% it is under the +5% bar but no action yet.
+  - **Earnings:** reported Dec 9 (behind us); next ~mid-March (~50 td out). No earnings exit flag.
+  - **Thesis:** intact. AVGO extended to a fresh high (hwm $405.65) on the Dec 9 AI-semi beat + raised guide + $20B buyback, the 12/21 OpenAI custom-chip financing-guarantee deal, and the UBS/Wells Fargo 2027 top-pick calls. **Verdict: HOLD, let the trailing stop work.**
+
+### Trade Ideas (regime ON → ideas screened; no NEW name clears the gate)
+Deterministic breakout/volume screen (`buy_gate.sh`, Alpaca bars, 12/29 close) across 19 liquid large-cap leaders. A valid *entry* needs #9 (breakout) AND #10 (volume ≥ 1.5×) AND #8 (catalyst) AND #7 (earnings >10 td) AND an orderly 3–8% pullback. Results:
+
+- **`$AVGO`** — ALREADY HELD. Still clears c9 (last-5 high 405.62 > prior 402.89) but now FAILS its own c10 volume (last-5 maxvol 536,756 < 1,277,606 threshold — breakout volume dried up) and pullback band only 1.5% (shadow c12 FAIL). Full gate returns **FAIL — c10_volume**. No additional AVGO buy (1/2 Technology slot used; would not add to an extended 6-day-old position regardless).
+- **Three names printed a marginal new high but NONE has volume confirmation (all c10 FAIL):** `$AMZN`, `$V`, `$GE` — c9 breakout True but c10 volume FAIL (unconfirmed thin-volume pokes, correctly rejected by #10).
+- **Everything else — c9 breakout FAIL** (still 20–40% below pre-selloff highs): `$NVDA`, `$GOOGL`, `$META`, `$AAPL`, `$MSFT`, `$ORCL`, `$JPM`, `$LLY`, `$COST`, `$TSLA`, `$AMD`, `$PLTR`, `$CRM`, `$UNH`, `$NFLX`.
+
+Summary: no non-held name clears BOTH #9 and #10. `$AVGO` remains the single legitimate breakout and we already hold it (and its own volume has now dried up). **No new in-gate entry available today.**
+
+### STOCK Act scan (idea-generation only — never a buy reason)
+- Not materially run (Gemini rate-limited; moot — no non-held name clears #9+#10, so no surfaced disclosure name could reach a buy without independently clearing the full 11-check gate). No names carried forward.
+
+### Risk Factors
+- **Thin year-end tape (into the 1/1 holiday).** Low-volume, gap-prone sessions; exaggerated moves possible. Poor environment to initiate new positions — patience over activity. A 1-position book with a live 12% trailing stop is well-positioned regardless.
+- **`$AVGO` single-name concentration / post-run extension.** The sole position is an extended, high-beta AI-semi name. Managed by the live 12% trailing stop (stop $356.97, ratcheting) + hard −8% cut (~$356.70); no averaging down. Stop-floor nuance: the trailing trigger ($356.97) now sits just above the −8% floor ($356.70) as AVGO's gains have carried the trail above the floor (true above ~+4.55% pnl basis); flagged for the midday scan per prior notes. If it breaks support on heavy volume or the catalyst inverts, cut per the rulebook.
+- **Companion routine gap.** Pre-market research has not committed since 12/28 (no 12/29 or today entry). Today's decision is unaffected (research run inline off deterministic reads); flagging that the companion pre-market/EOD routines may not be firing.
+
+### Decision
+**HOLD — no new trades. Regime ON (+1.87%, firm). Hold `$AVGO` (6 sh, +3.12%) with its live 12% trailing stop (stop $356.97); no sell-side rule triggered, earnings behind us, thesis intact.** `buy_gate.sh` confirms SPY (736.52) above its 20-day SMA (722.98) by +1.87% → #1 passes. No non-held name clears breakout+volume: the only three new highs (AMZN, V, GE) all fail the 1.5× volume filter (#10), and every other leader is below its pre-selloff high (#9) — so there is no new in-gate entry, and initiating into a thin year-end tape would be poor timing regardless. Book is **1/5 positions (AVGO, 1/2 Technology)**, new buys this week 0/3, day-trades 0/3. **No urgent condition: AVGO +3.12% (no −8%), no earnings ≤10d, regime did not flip (ON→ON).** Let the trailing stop do its job; keep ~$96.8k cash dry for a clean in-gate setup. Force nothing. (STEP 7: no trades placed → no commit.)
