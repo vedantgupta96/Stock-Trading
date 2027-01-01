@@ -328,3 +328,65 @@
 ### Grade: B+
 
 *Best week in the review history: a disciplined, fully-documented, risk-capped entry that ended a 16-week drought on a textbook setup, with the regime earned fresh every session and the mandatory stop live. Held back from an A only because the result is a single small, still-unrealized position — the headline week return (+0.06%) badly trailed a +1.76% index, and idea flow remains one name deep.*
+
+---
+
+## Week of DEC 28 – JAN 01
+
+*Four-session week (Mon 12/28 – Thu 12/31); **markets closed Fri Jan 1 (New Year's Day)**, so all Friday-close figures are the Thu 12/31 close. The book carried its single position — **AVGO (6 sh @ $387.71, entered 12/22, prior week)** — through the whole week with its mandatory 12% trailing stop live; **0 new buys, 0 closes.** The notable feature of the week: the S&P fell **−2.30%** (a sharp year-end reversal, most of it on 12/31) while the ~97%-cash book finished essentially flat (−0.07%) — **the first week in this review's history where the low-deployment posture was an advantage, not an opportunity cost.** AVGO round-tripped its post-entry gain (+4.15% on 12/28 → −0.22% at week end) but never came near any stop. Regime stayed ON all four sessions but the cushion compressed hard — +1.86% (12/28) → **+0.17% at the 12/31 close** (SPY 723.07 vs 20-day SMA 721.85) — leaving it on a knife's edge into next week.*
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting equity (Mon open) | $99,211.91 *(equity carried into Mon 12/28 = prior-week Thu 12/24 close; recorded as last_equity on the 12/28 snapshot — no separate 12/28 open snapshot)* |
+| Ending equity (Fri close) | $99,142.73 *(live Alpaca, balance_asof 2026-12-31; portfolio_value $99,142.73)* |
+| Week return | −$69.18 (−0.07%) |
+| S&P 500 week return | **−2.30%** *(SPY IEX-feed proxy: 740.08 close Thu 12/24 → 723.07 close Thu 12/31; deterministic Alpaca bars — Gemini down 11th consecutive run)* |
+| Trades taken | 0 (0 new buys, 0 closed) |
+| Win / Loss / Open | W:0 L:0 O:1 (AVGO open) |
+| Win rate (closed only) | N/A (no closed trades) |
+| Best trade | N/A (no closed trades); AVGO open −0.22% |
+| Worst trade | N/A (no closed trades); AVGO open −0.22% |
+| Profit factor | N/A (no closed trades) |
+| Regime filter days | 4 ON / 0 OFF — but compressing fast. Fresh deterministic `buy_gate.sh` reads: 12/28 +1.86% (firm), 12/31 pre-market +0.96% (eased); 12/29 & 12/30 carried the last-read ON (no committed fresh read/EOD). **Friday-close computed read: SPY 723.07 > 20-day SMA 721.85, +0.17% — still ON but razor-thin after the 12/31 ~0.9% index drop.** |
+
+### Closed Trades This Week
+| Symbol | Entry | Exit | P&L | Reason |
+|--------|-------|------|-----|--------|
+| — | — | — | — | No trades closed this week (last close was PLTR on 9/2, realized −$111.77). |
+
+### Open Positions at Week End
+| Symbol | Entry | Current | Unreal. P&L | Stop |
+|--------|-------|---------|-------------|------|
+| AVGO | $387.71 (6 sh, 12/22) | $386.85 (12/31 close) | −$5.18 (−0.22%) | 12% trailing GTC (order f0184ed3, stop $356.972, hwm $405.65) |
+
+*1/5 positions (1/2 Technology). Cash $96,821.63; long market value $2,321.10. Phase P&L −$857.27 (−0.86%) off the live $100k base.*
+
+### What Worked
+- **For once, the defensive posture paid off directly — the book beat the index by ~+2.2 points in a down week.** The S&P fell −2.30% (a sharp year-end reversal, concentrated in the 12/31 session) while the ~97%-cash book finished −0.07%. Every prior review in this file flagged cash/low-deployment as an *opportunity cost* against an up market; this is the first week the exact same posture was an *advantage*, insulating the account from a −2.3% tape. Capital preservation is the mandate, and it did its job when the tape finally turned.
+- **Risk control held through the round-trip — zero drawdown of consequence, no rule violation.** AVGO gave back its entire post-entry gain (+4.15% on 12/28 → −0.22% now) yet never came within ~8% of any stop; the mandatory 12% trailing stop stayed live and, after ratcheting to hwm $405.65, its trigger ($356.972) now sits *above* the hard −8% cut floor ($356.696) — the position is fully protected (`stop_watchdog.sh`: 0 unprotected). No averaging down, no oversize, no mental stops.
+- **Regime was earned fresh, not assumed, on the sessions that mattered.** Deterministic `buy_gate.sh` reads were placed 12/28 (+1.86%) and 12/31 (+0.96%), directly addressing the stale-regime failure mode from the 10/19–23 review. The gate correctly kept the book from adding into a thin, gap-prone year-end tape when no new name cleared c9+c10.
+- **The gate kept us out of low-conviction pokes, correctly.** Across 19 liquid leaders screened 12/28 & 12/31, the only new-high names (AMZN, V, GE, PLTR) all failed the 1.5× volume filter (c10); the mega-cap complex (NVDA, GOOGL, ORCL still 20–40% below prior highs) failed c9. None were forced — and given the 12/31 index reversal, sitting tight was right.
+
+### What Didn't Work
+- **AVGO round-tripped its entire gain and is now slightly underwater — the time-stop clock is now a live concern.** The only position went from +4.15% (12/28) to −0.22% (12/31 close). It is nowhere near the −8% cut, but the **15-trading-day time stop (deadline ~2027-01-14, closes if < +5%)** is now a real risk: with ~7 trading days left and the position below water, AVGO must put on ~5%+ to avoid a time-stop exit. The post-earnings momentum that justified the entry has fully stalled.
+- **Idea flow produced literally zero new candidates — the bench is still empty.** Eleven-plus weeks on, AVGO remains the *only* large-cap leader to have reclaimed a volume-confirmed fresh high, and even it now fails its own c10 (breakout volume dried up). There is still no second name in the gate; the drought "broke" with one position that has since gone flat.
+- **Mid-week cadence gaps persist.** Only 2 of 4 sessions (12/28, 12/31) ran a committed routine with a fresh read; 12/29 and 12/30 have no committed research or EOD snapshot. Equity moved little, but the audit trail still has holes — the same lower-stakes process item flagged since July.
+- **Research tooling is effectively blind on macro — Gemini down 11 straight runs (HTTP 429).** VIX/sector/mover color is stale (latest datable VIX ~14.82 on 12/24). Every regime/breakout/volume/sizing decision held because it rests on deterministic Alpaca reads, but the qualitative macro read has been dark for weeks and should be restored.
+
+### Key Lessons
+- **The regime filter and the defensive posture are a system — this week showed both sides of the trade.** For ~3 months, sitting in cash/low-deployment cost the book relative to a grinding-up market, and those reviews said so plainly. The *reason* to accept that cost is precisely weeks like this one: when the tape reverses −2.3%, the same discipline that "lagged" now protects. Do not let a run of opportunity-cost weeks erode conviction in the rule — the payoff is asymmetric and shows up exactly when it's needed.
+- **A winner that round-trips to flat is a managed exit waiting to happen, not a hold-forever.** AVGO is still rule-compliant (above all stops, thesis intact, earnings far off), so no action is due *yet* — but the time stop exists precisely to recycle dead money. The discipline next week is to honor it: if AVGO is still < +5% by ~1/14, it gets closed, freeing the ~$2.3k for a better setup. Don't rationalize holding a stalled position past its time stop.
+- **"Regime ON" is a margin, not a binary, and the margin is now thin.** The cushion collapsed from +1.86% to +0.17% in four sessions on the 12/31 reversal. A single more down session likely flips the regime OFF. The lesson is to re-read it *every* session next week and let a fresh read — not momentum from the prior ON reads — govern any new entry.
+
+### Adjustments for Next Week
+- **No rule changes.** No rule has proven out for 2+ consecutive weeks or failed badly with data to justify a rulebook edit; the regime filter and the gate performed exactly as designed (kept the book defensive into a −2.3% reversal, rejected every unconfirmed breakout), so `memory/TRADING-STRATEGY.md` is left unchanged. AVGO is a ~2-week-old position — far too new to inform any rule.
+- **Position management (binding):** HOLD AVGO and let the live 12% trailing stop work (stop $356.972, above the −8% floor — fully protected). **The time stop is the key watch item:** deadline ~2027-01-14, ~7 trading days out; at −0.22% it is far below the +5% threshold, so unless it rallies it will be a time-stop close mid-January. Winner-tighten tiers (+15% → 7% @ ~$445.87; +20% → 5% @ ~$465.26) are not in play. Hard −8% cut ~$356.70. No averaging down.
+- **Regime watch (binding):** the ON cushion is razor-thin (+0.17% at the 12/31 close). The very first task Monday (1/4) is a fresh `buy_gate.sh` read — if SPY closes back below ~721.85 the regime flips OFF and no new longs are allowed; do not carry the stale ON reads. Let the fresh read govern.
+- **Process focus:** (1) restore `gemini.sh` (11 consecutive 429s) so macro/VIX/sector context returns; (2) place a fresh `buy_gate.sh` regime read **every** session — don't let 12/29–12/30-style gaps recur, especially with the margin this thin; (3) commit an EOD snapshot every session.
+- **Event-risk map:** first full week of 2027; earnings calendar quiet until mid-January (AVGO next reports ~mid-March, ~47 td out — no earnings exit risk). Watch early-January macro (ISM, jobs data the following week) and whether the 12/31 reversal extends into a regime flip. Do not force an entry into a thin, newly two-sided tape.
+- **Watchlist:** a *second* qualifying name — any leader printing a fresh 3-month/52-week high on ≥1.5× 20-day volume with a documented catalyst and an orderly 3–8% pullback, earnings >10 td out — **but only if a fresh read confirms regime ON.** Up to 3 new trades and 4 position slots available. Force nothing.
+
+### Grade: B
+
+*A clean, fully rule-compliant defensive week — and for the first time in this review's history, the low-deployment posture was vindicated by the tape rather than penalized by it (−0.07% vs a −2.30% S&P, ~+2.2 pts of relative outperformance). Risk control, the live-and-now-fully-protected stop, and the fresh regime reads were all sound. Held back from higher because it was an entirely passive week: no offense, the lone position round-tripped its gain to slightly negative (with a time-stop decision now looming ~1/14), idea flow is still zero-deep, and the macro tooling has been dark for weeks. Not the drought-breaking B+ of the prior week, but a week where the discipline earned its keep on the defensive side.*
